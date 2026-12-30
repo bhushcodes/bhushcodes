@@ -14,30 +14,20 @@
 
   <br />
 
-  <!-- Quick-Jump Navigation & Primary CTAs -->
+  <!-- Primary Icon Links (All open in new tab) -->
   <p>
     <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/🌐_Personal_Website-bhushan--pawar.vercel.app-0EA5E9?style=for-the-badge&labelColor=0F172A" alt="Personal Website" />
+      <img src="https://img.shields.io/badge/Personal_Website-bhushan--pawar.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A" alt="Personal Website" />
     </a>
     <a href="https://instagram.com/bhushverse" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/Instagram-@bhushverse-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0F172A" alt="Instagram @bhushverse" />
     </a>
-    <a href="mailto:bhushanpawar1800@gmail.com">
+    <a href="mailto:bhushanpawar1800@gmail.com" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/Email-bhushanpawar1800@gmail.com-FA7343?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email Bhushan" />
     </a>
     <a href="https://github.com/bhushcodes?tab=repositories" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/Repositories-29_Public-818CF8?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="29 Public Repositories" />
+      <img src="https://img.shields.io/badge/GitHub-@bhushcodes_(29_Repos)-818CF8?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="GitHub @bhushcodes" />
     </a>
-  </p>
-
-  <!-- Section Jump Links -->
-  <p>
-    <a href="#-personal-website--about"><strong>About</strong></a> &nbsp;·&nbsp;
-    <a href="#-macos--swift-studio"><strong>macOS Studio</strong></a> &nbsp;·&nbsp;
-    <a href="#-web--creative-coding-arcade"><strong>Web Arcade</strong></a> &nbsp;·&nbsp;
-    <a href="#-interactive-explorer"><strong>All Repos</strong></a> &nbsp;·&nbsp;
-    <a href="#-tech-stack--craft"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
-    <a href="#-connect-with-me"><strong>Connect</strong></a>
   </p>
 
 </div>
@@ -49,14 +39,15 @@
 ## 🌐 Personal Website & About
 
 > **All my shipped projects, live demos, build logs, and stories live on my personal website:**
-> ### 🚀 [**bhushan-pawar.vercel.app**](https://bhushan-pawar.vercel.app/)
+>
+> <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/🚀_Visit_Personal_Website-bhushan--pawar.vercel.app-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B0F19" alt="Visit Personal Website" /></a>
 
 I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & native macOS developer, chess coach, and writer based in **Pune, India**. I love blending **Neo-Brutalism**, **Glassmorphism**, and **retro-arcade energy** into fast, tactile software—from Swift 6 desktop apps to interactive web playgrounds.
 
 - 🍎 **Native macOS Studio:** Building high-performance desktop apps with **Swift 6, SwiftUI, AVFoundation, and VideoToolbox**.
 - 🌐 **Creative Web & Full-Stack:** Shipping React, Vite, TypeScript, Firebase, and MongoDB experiences.
-- ♟️ **Beyond Code:** Running **Bhushan Chess Academy**, writing poems & stories on **Dead Poet / DeadBlogs**, and sharing builds on Instagram [**@bhushverse**](https://instagram.com/bhushverse).
-- 🤝 **Open to Collaborate:** Freelance builds, internships, and creative software collaborations — reach me at [`bhushanpawar1800@gmail.com`](mailto:bhushanpawar1800@gmail.com).
+- ♟️ **Beyond Code:** Running **Bhushan Chess Academy**, writing poems & stories on **Dead Poet / DeadBlogs**, and sharing builds on Instagram <a href="https://instagram.com/bhushverse" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/@bhushverse-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram @bhushverse" /></a>.
+- 🤝 **Open to Collaborate:** Freelance builds, internships, and creative software collaborations — reach me via <a href="mailto:bhushanpawar1800@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/bhushanpawar1800@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email bhushanpawar1800@gmail.com" /></a>.
 
 <p align="center">
   <img src="./assets/images/divider.svg" width="100%" alt="" />
@@ -74,11 +65,11 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
 
 | App | Stack & Style | What It Does | Links |
 | :--- | :--- | :--- | :--- |
-| **🎵 MusifyForMAC** | `Swift 6` · `SwiftUI` · `Glassmorphism` | Native macOS music streaming & offline player crafted with translucent macOS aesthetics. | [Repo](https://github.com/bhushcodes/MusifyForMAC) · [Site](https://github.com/bhushcodes/musifyformacwebsite) |
-| **🖼️ NeoWallByBhuShan** ⭐ | `Swift 6` · `AVFoundation` · `VideoToolbox` | Native macOS 4K live wallpaper engine with bold Neo-Brutalist UI. | [Repo](https://github.com/bhushcodes/NeoWallByBhuShan) · [Live Site](https://bhushcodes.github.io/neowallbybhushanwebsite/) |
-| **📚 BhuShanComicReader** | `Swift` · `macOS` · `Android` | YACReader-based native comic reader — Neo-Brutalism Edition. | [Repo](https://github.com/bhushcodes/BhuShanComicReader) · [Site](https://github.com/bhushcodes/bhushancomicreaderwebsite) |
-| **🌄 bwallpaper** | `Swift` · `HTML` | Sleek native wallpaper companion & dedicated showcase site. | [Repo](https://github.com/bhushcodes/bwallpaper) · [Site](https://github.com/bhushcodes/bwallpaperwebsite) |
-| **🎬 vidwally** | `JavaScript` · `Chrome Extension` | 4K video wallpaper engine right inside your Chrome new tabs. | [Repo](https://github.com/bhushcodes/vidwally) |
+| **🎵 MusifyForMAC** | `Swift 6` · `SwiftUI` · `Glassmorphism` | Native macOS music streaming & offline player crafted with translucent macOS aesthetics. | <a href="https://github.com/bhushcodes/MusifyForMAC" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="MusifyForMAC Repo" /></a> <a href="https://github.com/bhushcodes/musifyformacwebsite" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="MusifyForMAC Website" /></a> |
+| **🖼️ NeoWallByBhuShan** ⭐ | `Swift 6` · `AVFoundation` · `VideoToolbox` | Native macOS 4K live wallpaper engine with bold Neo-Brutalist UI. | <a href="https://github.com/bhushcodes/NeoWallByBhuShan" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="NeoWallByBhuShan Repo" /></a> <a href="https://bhushcodes.github.io/neowallbybhushanwebsite/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="NeoWallByBhuShan Live Site" /></a> |
+| **📚 BhuShanComicReader** | `Swift` · `macOS` · `Android` | YACReader-based native comic reader — Neo-Brutalism Edition. | <a href="https://github.com/bhushcodes/BhuShanComicReader" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="BhuShanComicReader Repo" /></a> <a href="https://github.com/bhushcodes/bhushancomicreaderwebsite" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="BhuShanComicReader Website" /></a> |
+| **🌄 bwallpaper** | `Swift` · `HTML` | Sleek native wallpaper companion & dedicated showcase site. | <a href="https://github.com/bhushcodes/bwallpaper" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="bwallpaper Repo" /></a> <a href="https://github.com/bhushcodes/bwallpaperwebsite" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="bwallpaper Website" /></a> |
+| **🎬 vidwally** | `JavaScript` · `Chrome Extension` | 4K video wallpaper engine right inside your Chrome new tabs. | <a href="https://github.com/bhushcodes/vidwally" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="vidwally Repo" /></a> |
 
 <p align="center">
   <img src="./assets/images/divider.svg" width="100%" alt="" />
@@ -96,50 +87,30 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
 
 | Project | Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **🕹️ bhushan-pawar** ⭐ | `React` · `JavaScript` · `Arcade UI` | My arcade-inspired personal website spotlighting all shipped projects & contact options. | [Live Site](https://bhushan-pawar.vercel.app/) · [Repo](https://github.com/bhushcodes/bhushan-pawar) |
-| **✨ bhushverse** | `JavaScript` | Creative web hub & digital playground matching `@bhushverse`. | [Repo](https://github.com/bhushcodes/bhushverse) |
-| **🪶 dead-poet** | `HTML` · `Firebase Auth` · `MongoDB` | Full-stack poetry platform with authentication and persistent collections. | [Live App](https://dead-poet.vercel.app) · [Repo](https://github.com/bhushcodes/dead-poet) |
-| **📜 deadblogs** | `TypeScript` · `Vintage UI` | Vintage-inspired blog where you can read my poems, stories, and essays. | [Live Blog](https://deadblogs.vercel.app) · [Repo](https://github.com/bhushcodes/deadblogs) |
-| **🏋️ gym-buddy** | `JavaScript` · `React` | Clean workout & gym progress tracker built for daily consistency. | [Live App](https://gym-buddy-rouge.vercel.app) · [Repo](https://github.com/bhushcodes/gym-buddy) |
-| **♟️ bhushan-chess-academy** ⭐ | `HTML` · `CSS` · `Formspree` | Coaching showcase in Pune with training paths, student wins & outreach forms. | [Repo](https://github.com/bhushcodes/bhushan-chess-academy) |
-| **🪐 solar-system-orbit-playground** | `HTML Canvas` · `JavaScript` | Interactive orbital simulator with real orbital speeds & time controls. | [Repo](https://github.com/bhushcodes/solar-system-orbit-playground) |
+| **🕹️ bhushan-pawar** ⭐ | `React` · `JavaScript` · `Arcade UI` | My arcade-inspired personal website spotlighting all shipped projects & contact options. | <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_Site-000000?style=flat-square&logo=vercel&logoColor=white" alt="bhushan-pawar Live Site" /></a> <a href="https://github.com/bhushcodes/bhushan-pawar" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="bhushan-pawar Repo" /></a> |
+| **✨ bhushverse** | `JavaScript` | Creative web hub & digital playground matching `@bhushverse`. | <a href="https://github.com/bhushcodes/bhushverse" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="bhushverse Repo" /></a> |
+| **🪶 dead-poet** | `HTML` · `Firebase Auth` · `MongoDB` | Full-stack poetry platform with authentication and persistent collections. | <a href="https://dead-poet.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_App-000000?style=flat-square&logo=vercel&logoColor=white" alt="dead-poet Live App" /></a> <a href="https://github.com/bhushcodes/dead-poet" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="dead-poet Repo" /></a> |
+| **📜 deadblogs** | `TypeScript` · `Vintage UI` | Vintage-inspired blog where you can read my poems, stories, and essays. | <a href="https://deadblogs.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_Blog-000000?style=flat-square&logo=vercel&logoColor=white" alt="deadblogs Live Blog" /></a> <a href="https://github.com/bhushcodes/deadblogs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="deadblogs Repo" /></a> |
+| **🏋️ gym-buddy** | `JavaScript` · `React` | Clean workout & gym progress tracker built for daily consistency. | <a href="https://gym-buddy-rouge.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_App-000000?style=flat-square&logo=vercel&logoColor=white" alt="gym-buddy Live App" /></a> <a href="https://github.com/bhushcodes/gym-buddy" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="gym-buddy Repo" /></a> |
+| **♟️ bhushan-chess-academy** ⭐ | `HTML` · `CSS` · `Formspree` | Coaching showcase in Pune with training paths, student wins & outreach forms. | <a href="https://github.com/bhushcodes/bhushan-chess-academy" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="bhushan-chess-academy Repo" /></a> |
+| **🪐 solar-system-orbit-playground** | `HTML Canvas` · `JavaScript` | Interactive orbital simulator with real orbital speeds & time controls. | <a href="https://github.com/bhushcodes/solar-system-orbit-playground" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="solar-system-orbit-playground Repo" /></a> |
 
 <p align="center">
   <img src="./assets/images/divider.svg" width="100%" alt="" />
 </p>
 
-## 🧭 Interactive Explorer
+## 🗂️ More Repositories & Learning Labs
 
-Click any drawer below to expand more projects, learning resources, and technical details:
-
-<details>
-<summary><strong>🗂️ Expand All Other Repositories & Learning Labs (Python, JS, Swift & More)</strong></summary>
-
-<br />
-
-| Repository | Focus | Description |
-| :--- | :--- | :--- |
-| [`swift-stopwatch`](https://github.com/bhushcodes/swift-stopwatch) | `Swift` | Clean native stopwatch experiment in Swift. |
-| [`gym-tracker-app`](https://github.com/bhushcodes/gym-tracker-app) | `JavaScript` | Companion fitness & workout tracking build. |
-| [`JS-mini-projects`](https://github.com/bhushcodes/JS-mini-projects) | `HTML` · `CSS` · `JS` | Collection of bite-sized interactive frontend mini projects. |
-| [`JavaScriptTutorial`](https://github.com/bhushcodes/JavaScriptTutorial) | `JavaScript` | Learn JS from Bhushan — hands-on examples and fundamentals. |
-| [`learn_python_doing_projects`](https://github.com/bhushcodes/learn_python_doing_projects) | `Python` | Project-based Python learning repository. |
-| [`python-cheatsheet`](https://github.com/bhushcodes/python-cheatsheet) | `Python` | *"Because even your pet rock can learn to code."* |
-| [`prompt-library`](https://github.com/bhushcodes/prompt-library) | `Notes` | Curated AI & developer prompts for fast workflows. |
-| [`Hotel-Management-System`](https://github.com/bhushcodes/Hotel-Management-System) | `Academic` | End-to-end hotel management coursework system. |
-
-</details>
-
-<details>
-<summary><strong>🎨 Design & Engineering Philosophy — Neo-Brutalism × Glassmorphism</strong></summary>
-
-<br />
-
-- **Tactile Interfaces:** Whether it's an arcade portfolio, a Neo-Brutalist macOS comic reader, or a frosted-glass music player, software should feel *alive* when you click it.
-- **Ship & Showcase:** Every native app gets its own dedicated web landing page (`musifyformacwebsite`, `neowallbybhushanwebsite`, `bhushancomicreaderwebsite`, `bwallpaperwebsite`) so anyone can preview the craft before downloading.
-- **Build in Public:** Everything I build is indexed on [**bhushan-pawar.vercel.app**](https://bhushan-pawar.vercel.app/) and shared on Instagram [**@bhushverse**](https://instagram.com/bhushverse).
-
-</details>
+| Repository | Focus | Description | Link |
+| :--- | :--- | :--- | :--- |
+| **⏱️ swift-stopwatch** | `Swift` | Clean native stopwatch experiment in Swift. | <a href="https://github.com/bhushcodes/swift-stopwatch" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="swift-stopwatch Repo" /></a> |
+| **💪 gym-tracker-app** | `JavaScript` | Companion fitness & workout tracking build. | <a href="https://github.com/bhushcodes/gym-tracker-app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="gym-tracker-app Repo" /></a> |
+| **🧩 JS-mini-projects** | `HTML` · `CSS` · `JS` | Collection of bite-sized interactive frontend mini projects. | <a href="https://github.com/bhushcodes/JS-mini-projects" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="JS-mini-projects Repo" /></a> |
+| **📘 JavaScriptTutorial** | `JavaScript` | Learn JS from Bhushan — hands-on examples and fundamentals. | <a href="https://github.com/bhushcodes/JavaScriptTutorial" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="JavaScriptTutorial Repo" /></a> |
+| **🐍 learn_python_doing_projects** | `Python` | Project-based Python learning repository. | <a href="https://github.com/bhushcodes/learn_python_doing_projects" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="learn_python_doing_projects Repo" /></a> |
+| **📝 python-cheatsheet** | `Python` | *"Because even your pet rock can learn to code."* | <a href="https://github.com/bhushcodes/python-cheatsheet" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="python-cheatsheet Repo" /></a> |
+| **🤖 prompt-library** | `Notes` | Curated AI & developer prompts for fast workflows. | <a href="https://github.com/bhushcodes/prompt-library" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="prompt-library Repo" /></a> |
+| **🏨 Hotel-Management-System** | `Academic` | End-to-end hotel management coursework system. | <a href="https://github.com/bhushcodes/Hotel-Management-System" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Hotel-Management-System Repo" /></a> |
 
 <p align="center">
   <img src="./assets/images/divider.svg" width="100%" alt="" />
@@ -151,30 +122,30 @@ Click any drawer below to expand more projects, learning resources, and technica
 
 **Native & Systems**
 <br />
-![Swift](https://img.shields.io/badge/Swift_6-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<img src="https://img.shields.io/badge/Swift_6-FA7343?style=for-the-badge&logo=swift&logoColor=white" alt="Swift 6" />
+<img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 
 <br />
 
 **Web, UI & Full-Stack**
 <br />
-![HTML5](https://img.shields.io/badge/HTML5-E44D26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0EA5E9?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<img src="https://img.shields.io/badge/HTML5-E44D26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/TailwindCSS-0EA5E9?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS" />
 
 <br />
 
 **Cloud & Data**
 <br />
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages" />
 
 </div>
 
@@ -185,7 +156,9 @@ Click any drawer below to expand more projects, learning resources, and technica
 ## 📊 GitHub Snapshot
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhushcodes&theme=tokyonight&hide_border=true&border_radius=12" alt="Bhushan's GitHub Streak" />
+  <a href="https://github.com/bhushcodes" target="_blank" rel="noopener noreferrer">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhushcodes&theme=tokyonight&hide_border=true&border_radius=12" alt="Bhushan's GitHub Streak" />
+  </a>
 </div>
 
 <p align="center">
@@ -220,7 +193,7 @@ Click any drawer below to expand more projects, learning resources, and technica
         </a>
       </td>
       <td align="center" width="190">
-        <a href="mailto:bhushanpawar1800@gmail.com">
+        <a href="mailto:bhushanpawar1800@gmail.com" target="_blank" rel="noopener noreferrer">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/gmail.svg" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/gmail.svg" />
@@ -271,6 +244,6 @@ Click any drawer below to expand more projects, learning resources, and technica
   <br />
 
   <p>
-    <strong>Built with ❤️ + ☕ in Pune by Bhushan Pawar · <a href="https://bhushan-pawar.vercel.app/">bhushan-pawar.vercel.app</a></strong>
+    <strong>Built with ❤️ + ☕ in Pune by Bhushan Pawar · <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer">bhushan-pawar.vercel.app</a></strong>
   </p>
 </div>
