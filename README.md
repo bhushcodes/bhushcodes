@@ -65,10 +65,10 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
 
 | App | Stack & Style | What It Does | Links |
 | :--- | :--- | :--- | :--- |
-| **🎵 MusifyForMAC** | `Swift 6` · `SwiftUI` · `Glassmorphism` | Native macOS music streaming & offline player crafted with translucent macOS aesthetics. | <a href="https://github.com/bhushcodes/MusifyForMAC" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="MusifyForMAC Repo" /></a> <a href="https://github.com/bhushcodes/musifyformacwebsite" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="MusifyForMAC Website" /></a> |
+| **🎵 MusifyForMAC** | `Swift 6` · `SwiftUI` · `Glassmorphism` | Native macOS music streaming & offline player crafted with translucent macOS aesthetics. | <a href="https://github.com/bhushcodes/MusifyForMAC" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="MusifyForMAC Repo" /></a> <a href="https://bhushcodes.github.io/musifyformacwebsite/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="MusifyForMAC Live Site" /></a> |
 | **🖼️ NeoWallByBhuShan** ⭐ | `Swift 6` · `AVFoundation` · `VideoToolbox` | Native macOS 4K live wallpaper engine with bold Neo-Brutalist UI. | <a href="https://github.com/bhushcodes/NeoWallByBhuShan" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="NeoWallByBhuShan Repo" /></a> <a href="https://bhushcodes.github.io/neowallbybhushanwebsite/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="NeoWallByBhuShan Live Site" /></a> |
 | **📚 BhuShanComicReader** | `Swift` · `macOS` · `Android` | YACReader-based native comic reader — Neo-Brutalism Edition. | <a href="https://github.com/bhushcodes/BhuShanComicReader" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="BhuShanComicReader Repo" /></a> <a href="https://github.com/bhushcodes/bhushancomicreaderwebsite" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="BhuShanComicReader Website" /></a> |
-| **🌄 bwallpaper** | `Swift` · `HTML` | Sleek native wallpaper companion & dedicated showcase site. | <a href="https://github.com/bhushcodes/bwallpaper" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="bwallpaper Repo" /></a> <a href="https://github.com/bhushcodes/bwallpaperwebsite" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="bwallpaper Website" /></a> |
+| **🌄 bwallpaper** | `Swift` · `HTML` | Sleek native wallpaper companion & dedicated showcase site. | <a href="https://github.com/bhushcodes/bwallpaper" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="bwallpaper Repo" /></a> <a href="https://bhushcodes.github.io/bwallpaperwebsite/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="bwallpaper Live Site" /></a> |
 | **🎬 vidwally** | `JavaScript` · `Chrome Extension` | 4K video wallpaper engine right inside your Chrome new tabs. | <a href="https://github.com/bhushcodes/vidwally" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="vidwally Repo" /></a> |
 
 <p align="center">
@@ -153,51 +153,45 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
   <img src="./assets/images/divider.svg" width="100%" alt="" />
 </p>
 
-## 📊 GitHub Snapshot
-
-<div align="center">
-  <a href="https://github.com/bhushcodes" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhushcodes&theme=tokyonight&hide_border=true&border_radius=12" alt="Bhushan's GitHub Streak" />
-  </a>
-</div>
-
-<p align="center">
-  <img src="./assets/images/divider.svg" width="100%" alt="" />
-</p>
-
 ## 🤝 Connect with Me
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="190">
+      <td align="center" width="210">
         <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer">
+          <img src="https://media.giphy.com/media/VbnUQpnihPSIg/giphy.gif" width="110" height="90" alt="Coding cat with glasses" />
+          <br /><br />
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/vercel.svg" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/vercel.svg" />
-            <img src="./assets/icons/light/vercel.svg" width="42" height="42" alt="Personal Website" />
+            <img src="./assets/icons/light/vercel.svg" width="28" height="28" alt="Personal Website" />
           </picture>
           <br /><strong>Personal Website</strong><br />
           <sub><code>bhushan-pawar.vercel.app</code></sub>
         </a>
       </td>
-      <td align="center" width="190">
+      <td align="center" width="210">
         <a href="https://instagram.com/bhushverse" target="_blank" rel="noopener noreferrer">
+          <img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" width="110" height="90" alt="Cat checking Instagram" />
+          <br /><br />
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/instagram.svg" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/instagram.svg" />
-            <img src="./assets/icons/light/instagram.svg" width="42" height="42" alt="Instagram" />
+            <img src="./assets/icons/light/instagram.svg" width="28" height="28" alt="Instagram" />
           </picture>
           <br /><strong>Instagram</strong><br />
           <sub><code>@bhushverse</code></sub>
         </a>
       </td>
-      <td align="center" width="190">
+      <td align="center" width="210">
         <a href="mailto:bhushanpawar1800@gmail.com" target="_blank" rel="noopener noreferrer">
+          <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="110" height="90" alt="Cute cat saying hello" />
+          <br /><br />
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/gmail.svg" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/gmail.svg" />
-            <img src="./assets/icons/light/gmail.svg" width="42" height="42" alt="Email" />
+            <img src="./assets/icons/light/gmail.svg" width="28" height="28" alt="Email" />
           </picture>
           <br /><strong>Email</strong><br />
           <sub><code>bhushanpawar1800@gmail.com</code></sub>
@@ -205,34 +199,40 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
       </td>
     </tr>
     <tr>
-      <td align="center" width="190">
+      <td align="center" width="210">
         <a href="https://github.com/bhushcodes" target="_blank" rel="noopener noreferrer">
+          <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="110" height="90" alt="Cat typing fast on laptop" />
+          <br /><br />
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/github.svg" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/github.svg" />
-            <img src="./assets/icons/light/github.svg" width="42" height="42" alt="GitHub" />
+            <img src="./assets/icons/light/github.svg" width="28" height="28" alt="GitHub" />
           </picture>
           <br /><strong>GitHub</strong><br />
           <sub><code>@bhushcodes</code></sub>
         </a>
       </td>
-      <td align="center" width="190">
+      <td align="center" width="210">
         <a href="https://linkedin.com/in/bhushcodes" target="_blank" rel="noopener noreferrer">
+          <img src="https://media.giphy.com/media/cfuL5gqFDreXx/giphy.gif" width="110" height="90" alt="Cool cat nodding" />
+          <br /><br />
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/linkedin.svg" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/linkedin.svg" />
-            <img src="./assets/icons/light/linkedin.svg" width="42" height="42" alt="LinkedIn" />
+            <img src="./assets/icons/light/linkedin.svg" width="28" height="28" alt="LinkedIn" />
           </picture>
           <br /><strong>LinkedIn</strong><br />
           <sub><code>in/bhushcodes</code></sub>
         </a>
       </td>
-      <td align="center" width="190">
+      <td align="center" width="210">
         <a href="https://x.com/bhushcodes" target="_blank" rel="noopener noreferrer">
+          <img src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif" width="110" height="90" alt="Cat waving hello" />
+          <br /><br />
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/x.svg" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/x.svg" />
-            <img src="./assets/icons/light/x.svg" width="42" height="42" alt="X (Twitter)" />
+            <img src="./assets/icons/light/x.svg" width="28" height="28" alt="X (Twitter)" />
           </picture>
           <br /><strong>X (Twitter)</strong><br />
           <sub><code>@bhushcodes</code></sub>
