@@ -1,15 +1,15 @@
 <div align="center">
 
-  <!-- Hero Banner (Clickable -> Personal Website) -->
+  <!-- Hero GIF (Clickable -> Personal Website) -->
   <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/images/hero-banner.svg" width="100%" alt="Bhushan Pawar — Native macOS (Swift 6), Creative Web & Full-Stack Builder" />
+    <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="Bhushan Pawar — Developer &amp; Creator" />
   </a>
 
-  <br /><br />
+  <h1>Hey, I'm Bhushan Pawar 👋</h1>
 
   <!-- Dynamic Typing Tagline -->
   <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Bhushan+Pawar+%F0%9F%91%8B+%E2%80%94+CS+Grad+Student+in+Pune;Building+Native+macOS+Apps+with+Swift+6+%26+SwiftUI;Crafting+Arcade+Portfolios%2C+Chess+Sites+%26+Poetry+Platforms;Explore+all+my+projects+at+bhushan-pawar.vercel.app" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=CS+Grad+Student+%C2%B7+Pune%2C+India;Building+Native+macOS+Apps+with+Swift+6+%26+SwiftUI;Crafting+Arcade+Portfolios%2C+Chess+Sites+%26+Poetry+Platforms;Explore+all+my+projects+at+bhushan-pawar.vercel.app" alt="Typing animation" />
   </a>
 
   <br />
@@ -32,9 +32,7 @@
 
 </div>
 
-<p align="center">
-  <img src="./assets/images/divider.svg" width="100%" alt="" />
-</p>
+---
 
 ## 🌐 Personal Website & About
 
@@ -49,15 +47,13 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
 - ♟️ **Beyond Code:** Running **Bhushan Chess Academy**, writing poems & stories on **Dead Poet / DeadBlogs**, and sharing builds on Instagram <a href="https://instagram.com/bhushverse" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/@bhushverse-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram @bhushverse" /></a>.
 - 🤝 **Open to Collaborate:** Freelance builds, internships, and creative software collaborations — reach me via <a href="mailto:bhushanpawar1800@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/bhushanpawar1800@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email bhushanpawar1800@gmail.com" /></a>.
 
-<p align="center">
-  <img src="./assets/images/divider.svg" width="100%" alt="" />
-</p>
+---
 
 ## 🍎 macOS & Swift Studio
 
 <div align="center">
   <a href="https://github.com/bhushcodes?tab=repositories&q=&type=&language=swift" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/images/macos-studio.jpg" width="88%" alt="macOS & Swift Native Apps Showcase — MusifyForMAC, NeoWallByBhuShan, BhuShanComicReader" />
+    <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="360" alt="macOS & Swift Native Apps Workflow" />
   </a>
 </div>
 
@@ -67,19 +63,17 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
 | :--- | :--- | :--- | :--- |
 | **🎵 MusifyForMAC** | `Swift 6` · `SwiftUI` · `Glassmorphism` | Native macOS music streaming & offline player crafted with translucent macOS aesthetics. | <a href="https://github.com/bhushcodes/MusifyForMAC" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="MusifyForMAC Repo" /></a> <a href="https://bhushcodes.github.io/musifyformacwebsite/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="MusifyForMAC Live Site" /></a> |
 | **🖼️ NeoWallByBhuShan** ⭐ | `Swift 6` · `AVFoundation` · `VideoToolbox` | Native macOS 4K live wallpaper engine with bold Neo-Brutalist UI. | <a href="https://github.com/bhushcodes/NeoWallByBhuShan" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="NeoWallByBhuShan Repo" /></a> <a href="https://bhushcodes.github.io/neowallbybhushanwebsite/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="NeoWallByBhuShan Live Site" /></a> |
-| **📚 BhuShanComicReader** | `Swift` · `macOS` · `Android` | YACReader-based native comic reader — Neo-Brutalism Edition. | <a href="https://github.com/bhushcodes/BhuShanComicReader" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="BhuShanComicReader Repo" /></a> <a href="https://github.com/bhushcodes/bhushancomicreaderwebsite" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="BhuShanComicReader Website" /></a> |
+| **📚 BhuShanComicReader** | `Swift` · `macOS` · `Android` | YACReader-based native comic reader — Neo-Brutalism Edition. | <a href="https://github.com/bhushcodes/BhuShanComicReader" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="BhuShanComicReader Repo" /></a> <a href="https://bhushcodes.github.io/bhushancomicreaderwebsite/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="BhuShanComicReader Live Site" /></a> |
 | **🌄 bwallpaper** | `Swift` · `HTML` | Sleek native wallpaper companion & dedicated showcase site. | <a href="https://github.com/bhushcodes/bwallpaper" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="bwallpaper Repo" /></a> <a href="https://bhushcodes.github.io/bwallpaperwebsite/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="bwallpaper Live Site" /></a> |
 | **🎬 vidwally** | `JavaScript` · `Chrome Extension` | 4K video wallpaper engine right inside your Chrome new tabs. | <a href="https://github.com/bhushcodes/vidwally" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="vidwally Repo" /></a> |
 
-<p align="center">
-  <img src="./assets/images/divider.svg" width="100%" alt="" />
-</p>
+---
 
 ## 🕹️ Web & Creative Coding Arcade
 
 <div align="center">
   <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/images/web-arcade.jpg" width="88%" alt="Web & Creative Coding Showcase — Solar System, Chess Academy, Poetry & Arcade Portfolio" />
+    <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="360" alt="Web & Creative Coding Arcade" />
   </a>
 </div>
 
@@ -95,9 +89,7 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
 | **♟️ bhushan-chess-academy** ⭐ | `HTML` · `CSS` · `Formspree` | Coaching showcase in Pune with training paths, student wins & outreach forms. | <a href="https://github.com/bhushcodes/bhushan-chess-academy" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="bhushan-chess-academy Repo" /></a> |
 | **🪐 solar-system-orbit-playground** | `HTML Canvas` · `JavaScript` | Interactive orbital simulator with real orbital speeds & time controls. | <a href="https://github.com/bhushcodes/solar-system-orbit-playground" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="solar-system-orbit-playground Repo" /></a> |
 
-<p align="center">
-  <img src="./assets/images/divider.svg" width="100%" alt="" />
-</p>
+---
 
 ## 🗂️ More Repositories & Learning Labs
 
@@ -112,9 +104,7 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
 | **🤖 prompt-library** | `Notes` | Curated AI & developer prompts for fast workflows. | <a href="https://github.com/bhushcodes/prompt-library" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="prompt-library Repo" /></a> |
 | **🏨 Hotel-Management-System** | `Academic` | End-to-end hotel management coursework system. | <a href="https://github.com/bhushcodes/Hotel-Management-System" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Hotel-Management-System Repo" /></a> |
 
-<p align="center">
-  <img src="./assets/images/divider.svg" width="100%" alt="" />
-</p>
+---
 
 ## 🧠 Tech Stack & Craft
 
@@ -149,9 +139,7 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
 
 </div>
 
-<p align="center">
-  <img src="./assets/images/divider.svg" width="100%" alt="" />
-</p>
+---
 
 ## 🤝 Connect with Me
 
@@ -160,88 +148,62 @@ I'm **Bhushan Pawar** (`@bhushcodes`), a Computer Science grad student, web & na
     <tr>
       <td align="center" width="210">
         <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer">
-          <img src="https://media.giphy.com/media/VbnUQpnihPSIg/giphy.gif" width="110" height="90" alt="Coding cat with glasses" />
+          <img src="https://media.giphy.com/media/VbnUQpnihPSIg/giphy.gif" width="120" height="95" alt="Coding cat with glasses" />
           <br /><br />
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/vercel.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/vercel.svg" />
-            <img src="./assets/icons/light/vercel.svg" width="28" height="28" alt="Personal Website" />
-          </picture>
-          <br /><strong>Personal Website</strong><br />
-          <sub><code>bhushan-pawar.vercel.app</code></sub>
+          <img src="https://img.shields.io/badge/Personal_Website-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Personal Website" />
+          <br /><sub><code>bhushan-pawar.vercel.app</code></sub>
         </a>
       </td>
       <td align="center" width="210">
         <a href="https://instagram.com/bhushverse" target="_blank" rel="noopener noreferrer">
-          <img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" width="110" height="90" alt="Cat checking Instagram" />
+          <img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" width="120" height="95" alt="Cat checking Instagram" />
           <br /><br />
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/instagram.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/instagram.svg" />
-            <img src="./assets/icons/light/instagram.svg" width="28" height="28" alt="Instagram" />
-          </picture>
-          <br /><strong>Instagram</strong><br />
-          <sub><code>@bhushverse</code></sub>
+          <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+          <br /><sub><code>@bhushverse</code></sub>
         </a>
       </td>
       <td align="center" width="210">
         <a href="mailto:bhushanpawar1800@gmail.com" target="_blank" rel="noopener noreferrer">
-          <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="110" height="90" alt="Cute cat saying hello" />
+          <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="120" height="95" alt="Cute cat saying hello" />
           <br /><br />
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/gmail.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/gmail.svg" />
-            <img src="./assets/icons/light/gmail.svg" width="28" height="28" alt="Email" />
-          </picture>
-          <br /><strong>Email</strong><br />
-          <sub><code>bhushanpawar1800@gmail.com</code></sub>
+          <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+          <br /><sub><code>bhushanpawar1800@gmail.com</code></sub>
         </a>
       </td>
     </tr>
     <tr>
       <td align="center" width="210">
         <a href="https://github.com/bhushcodes" target="_blank" rel="noopener noreferrer">
-          <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="110" height="90" alt="Cat typing fast on laptop" />
+          <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="120" height="95" alt="Cat typing fast on laptop" />
           <br /><br />
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/github.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/github.svg" />
-            <img src="./assets/icons/light/github.svg" width="28" height="28" alt="GitHub" />
-          </picture>
-          <br /><strong>GitHub</strong><br />
-          <sub><code>@bhushcodes</code></sub>
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+          <br /><sub><code>@bhushcodes</code></sub>
         </a>
       </td>
       <td align="center" width="210">
         <a href="https://linkedin.com/in/bhushcodes" target="_blank" rel="noopener noreferrer">
-          <img src="https://media.giphy.com/media/cfuL5gqFDreXx/giphy.gif" width="110" height="90" alt="Cool cat nodding" />
+          <img src="https://media.giphy.com/media/cfuL5gqFDreXx/giphy.gif" width="120" height="95" alt="Cool cat nodding" />
           <br /><br />
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/linkedin.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/linkedin.svg" />
-            <img src="./assets/icons/light/linkedin.svg" width="28" height="28" alt="LinkedIn" />
-          </picture>
-          <br /><strong>LinkedIn</strong><br />
-          <sub><code>in/bhushcodes</code></sub>
+          <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+          <br /><sub><code>in/bhushcodes</code></sub>
         </a>
       </td>
       <td align="center" width="210">
         <a href="https://x.com/bhushcodes" target="_blank" rel="noopener noreferrer">
-          <img src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif" width="110" height="90" alt="Cat waving hello" />
+          <img src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif" width="120" height="95" alt="Cat waving hello" />
           <br /><br />
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/x.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/x.svg" />
-            <img src="./assets/icons/light/x.svg" width="28" height="28" alt="X (Twitter)" />
-          </picture>
-          <br /><strong>X (Twitter)</strong><br />
-          <sub><code>@bhushcodes</code></sub>
+          <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=flat-square&logo=x&logoColor=white" alt="X (Twitter)" />
+          <br /><sub><code>@bhushcodes</code></sub>
         </a>
       </td>
     </tr>
   </table>
 
   <br />
+
+  <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://media.giphy.com/media/3oEduSbSGpGaRX2Vri/giphy.gif" width="260" alt="Thank you animation" />
+  </a>
 
   <p>
     <strong>Built with ❤️ + ☕ in Pune by Bhushan Pawar · <a href="https://bhushan-pawar.vercel.app/" target="_blank" rel="noopener noreferrer">bhushan-pawar.vercel.app</a></strong>
